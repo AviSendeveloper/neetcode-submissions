@@ -1,0 +1,17 @@
+class Solution {
+    /**
+     * @param {number[]} nums
+     * @return {number[]}
+     */
+    getConcatenation(nums) {
+        const arrLength = nums.length;
+        const result = new Array(arrLength * 2);
+
+        for (let i=0; i<arrLength; i++) {
+            result[i] = nums[i];
+            result[arrLength + i] = nums[i];
+        }
+
+        return result;
+    }
+}
